@@ -1,4 +1,4 @@
-"""Training-only bindings for independently obtained upstream components."""
+"""Baseline training adapters."""
 from .native import NativeTrainingAdapter
 
 __all__ = ["NativeTrainingAdapter"]

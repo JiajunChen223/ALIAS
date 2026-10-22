@@ -1,4 +1,4 @@
-"""Bind native training losses without substituting a generic objective."""
+"""Baseline training losses."""
 import torch
 from torch import nn
 from torch.nn import functional as F
@@ -39,17 +39,11 @@ def bhsr_loss(stages, auxiliary, target, completed_updates):
 
 
 class NativeTrainingAdapter(nn.Module):
-    """Wrap native components supplied by a user-owned factory.
+    """Map upstream components to a scalar training_loss(batch, update).
 
-    PSRT/SMGU-Net/MCIFNet: native(lr_hsi, hr_msi) returns the training image.
-    CSSNet: native returns (image, hsi_features, msi_features); criterion is
-    the upstream SSIM loss with signature criterion(target, image).
-    LE-Mamba: native is the observation-to-image training binding; criterion
-    is the upstream HybridL1SSIM with its original return convention.
-    BHSR-Net: native returns (stage_images, auxiliary_image).
-    DDIF/EMR-Diff/SSFNR: native.training_loss(lr_hsi, hr_msi, target) must
-    expose the method-specific stochastic or coefficient training objective.
-    The native source and its dependencies are installed separately.
+    CSSNet returns (image, HSI features, MSI features); BHSR-Net returns
+    (stage images, auxiliary image). CSSNet and LE-Mamba require their SSIM
+    criterion. DDIF, EMR-Diff and SSFNR supply training_loss(lr, ms, target).
     """
 
     def __init__(self, method, native, criterion=None):

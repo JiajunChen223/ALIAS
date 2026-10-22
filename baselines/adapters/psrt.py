@@ -1,4 +1,4 @@
-"""PSRT training factory using a separately obtained pinned author checkout."""
+"""PSRT training component factory."""
 from pathlib import Path
 from types import ModuleType, SimpleNamespace
 import sys

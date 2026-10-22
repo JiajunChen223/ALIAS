@@ -39,11 +39,11 @@ class ModelEMA:
 def build_optimizer(model, recipe):
     phases = recipe["offline_phases"]
     if len(phases) != 1 or phases[0]["scheduler"]["type"] != "constant":
-        raise ValueError("This training utility supports the declared single constant-LR phase")
+        raise ValueError("Expected one training phase with a constant learning rate")
     spec = copy.deepcopy(phases[0]["optimizer"])
     kind = spec.pop("type")
     if kind not in ("Adam", "AdamW"):
-        raise ValueError("Optimizer must match the declared Adam/AdamW recipe")
+        raise ValueError("Supported optimizers are Adam and AdamW")
     spec["betas"] = tuple(spec["betas"])
     params = [p for p in model.parameters() if p.requires_grad]
     if not params:
@@ -79,7 +79,7 @@ def train(model, batches, recipe, output, *, device="cpu", seed=0):
     if (recipe.get("successful_optimizer_updates") != 10000 or seed != 0
             or recipe.get("seed") != 0 or recipe.get("effective_batch_size") != 1
             or recipe.get("checkpoint_selection") != "last"):
-        raise ValueError("The released paper configuration requires 10000 updates and seed 0")
+        raise ValueError("Expected 10000 updates, seed 0, batch size one and last checkpoint")
     set_seed(seed)
     model = model.to(device=device, dtype=torch.float32).train()
     optimizer = build_optimizer(model, recipe)

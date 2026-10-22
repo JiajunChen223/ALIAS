@@ -1,4 +1,4 @@
-"""The training budget counts completed optimizer steps, rather than batches."""
+"""Successful optimizer-step counter."""
 from dataclasses import dataclass
 
 

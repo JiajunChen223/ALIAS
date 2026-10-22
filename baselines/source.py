@@ -1,4 +1,4 @@
-"""Check an independently obtained source tree against a pinned upstream commit."""
+"""Verify upstream commit and file hashes."""
 import hashlib
 import json
 import subprocess
@@ -13,7 +13,7 @@ def verify_source(method, folder):
     result = subprocess.run(["git", "-C", str(folder), "rev-parse", "HEAD"],
                             check=True, capture_output=True, text=True)
     if result.stdout.strip() != record["commit"]:
-        raise ValueError("Upstream checkout does not match the declared commit")
+        raise ValueError("Upstream commit mismatch")
     for relative, expected in record.get("content_sha256", {}).items():
         path = (folder / relative).resolve()
         if not path.is_relative_to(folder) or not path.is_file():

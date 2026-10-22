@@ -1,4 +1,4 @@
-"""Train a native baseline supplied through an explicit source factory."""
+"""Train a baseline with a module:function component factory."""
 import argparse
 import importlib
 import json

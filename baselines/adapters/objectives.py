@@ -44,15 +44,11 @@ class EMRTraining(nn.Module):
 
 
 class SSFNRTraining(nn.Module):
-    """Native coefficient network with an explicit upstream preparation callback.
-
-    prepare(lr_hsi, hr_msi) returns (coefficients, basis), where basis is BCP
-    and coefficients are BPHW. Preparation remains the upstream method's job.
-    """
+    """prepare(lr, ms) returns BPHW coefficients and a BCP spectral basis."""
     def __init__(self, native, prepare, coefficient_scale=255.0):
         super().__init__()
         if coefficient_scale != 255.0:
-            raise ValueError("The released coefficient convention uses a scale of 255")
+            raise ValueError("Coefficient scale must be 255")
         self.native, self.prepare = native, prepare
         self.coefficient_scale = coefficient_scale
 

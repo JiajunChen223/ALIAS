@@ -8,7 +8,7 @@ EPS = 1e-8
 MSE_FLOOR = 1e-12
 
 def scene_scores(reference, prediction, *, scale, region_mask=None):
-    """Score one HWC scene. Only a fixed, reference-defined mask is permitted."""
+    """Score matching HWC arrays with an optional fixed reference mask."""
     if type(scale) is not int or scale < 1:
         raise ValueError("scale must be the explicit positive HR/LR ratio")
     if np.iscomplexobj(reference) or np.iscomplexobj(prediction):
@@ -20,7 +20,7 @@ def scene_scores(reference, prediction, *, scale, region_mask=None):
     if not np.isfinite(ref).all() or not np.isfinite(raw).all():
         raise ValueError("nonfinite predictions are errors, never repaired")
     if np.any(ref < 0) or np.any(ref > 1):
-        raise ValueError("reference must retain its declared [0,1] normalization")
+        raise ValueError("Reference values must be in [0,1]")
     if region_mask is None:
         region = np.ones(ref.shape[:2], dtype=bool)
     else:
@@ -54,7 +54,7 @@ def scene_scores(reference, prediction, *, scale, region_mask=None):
     nx, ny = np.linalg.norm(x, axis=1), np.linalg.norm(y, axis=1)
     nonzero_prediction = ny > EPS
     angle = np.full(nx.shape, 90.0, dtype=np.float64)
-    # Do not floor every nonzero norm product at EPS; that biases dark spectra.
+    # Preserve nonzero spectral norms for dark pixels.
     denominator = nx[nonzero_prediction] * ny[nonzero_prediction]
     cosine = np.sum(x[nonzero_prediction] * y[nonzero_prediction], axis=1) / denominator
     angle[nonzero_prediction] = np.degrees(np.arccos(np.clip(cosine, -1.0, 1.0)))
