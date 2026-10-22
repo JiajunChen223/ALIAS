@@ -1,0 +1,33 @@
+{
+  "method_id": "smgunet",
+  "seed": 0,
+  "effective_batch_size": 1,
+  "successful_optimizer_updates": 10000,
+  "checkpoint_selection": "last",
+  "offline_phases": [
+    {
+      "name": "supervised_training",
+      "successful_optimizer_updates": 10000,
+      "optimizer": {
+        "type": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 0.0,
+        "betas": [
+          0.5,
+          0.999
+        ],
+        "eps": 1e-08
+      },
+      "loss": {
+        "type": "mean_L1"
+      },
+      "gradient_clip_norm": null,
+      "scheduler": {
+        "type": "constant",
+        "horizon": 10000,
+        "unit": "successful_optimizer_update"
+      }
+    }
+  ],
+  "ema_decay": null
+}

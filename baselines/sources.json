@@ -1,0 +1,147 @@
+{
+  "cssnet": {
+    "commit": "6f75e5e95285b7e332baeaca97b4747e91754b43",
+    "url": "https://github.com/rs-lsl/CSSNet",
+    "family": "learning",
+    "source_distribution": "obtain_separately_from_upstream",
+    "content_sha256": {
+      "function.py": "15bb78f65464705f1684c12e8cb0a921449f2856048903c6e5722ff9c74348f3",
+      "loss_function.py": "8362e90b7d0039989a858150190fe7f518cb1907dd9f4cfe6c2da5c51bd74e3a",
+      "ours/ournet_structure_red_1014.py": "d38706baef56b9930ce88767b2e3d75814f68e0968a12b1362fe5534378f815c"
+    },
+    "display_name": "CSSNet"
+  },
+  "psrt": {
+    "commit": "9c2be904f901d4b6e2991413adea753d94be73fd",
+    "url": "https://github.com/shangqideng/PSRT",
+    "family": "learning",
+    "source_distribution": "obtain_separately_from_upstream",
+    "content_sha256": {
+      "model/model_SR.py": "226361aea31e356ad17f9a424481dae3d526562bd9ac18fa485e7fedc6caaa72"
+    },
+    "display_name": "PSRT"
+  },
+  "le_mamba": {
+    "commit": "134434abbabc894da07a3e10841729c668b0290a",
+    "url": "https://github.com/294coder/Efficient-MIF",
+    "family": "learning",
+    "source_distribution": "obtain_separately_from_upstream",
+    "content_sha256": {
+      "model/module/layer_norm.py": "42c19ca1b5fbe0e06598d8bee0f539fde111567c6c33f884e6f22cef25e2b95c",
+      "model/module/vmamba_module_v3.py": "92866a9a0eddb3b2082e7e1c9ee7c496c02d38e9b087cb0f6538dd4d9cf79b39",
+      "model/LEMamba.py": "ba3b7394431912802f9373075367b8cfcd942de41abc641b73ea1a960a0e6b6a",
+      "model/module/helper_func.py": "c7c518f59c64568939a5b59c4d01f52766c3f5d4d6633d8c69de13509cd7bbd4",
+      "utils/loss_utils.py": "95bc8f6b4951bae8dc9f2b826618c3ce31464ff1e4f9aee287872f03a70b0c6b"
+    },
+    "display_name": "LE-Mamba"
+  },
+  "ddif": {
+    "commit": "e7e7ce4c2ec80e69d7be2eaac926aa84e0ae09bd",
+    "url": "https://github.com/294coder/Dif-PAN",
+    "family": "learning",
+    "source_distribution": "obtain_separately_from_upstream",
+    "content_sha256": {
+      "models/sr3_dwt.py": "51a6c84fe9abe41207f5be6a56b8ee88dc71a1512716ffac1d988542b968749e",
+      "diffusion/diffusion_ddpm_pan.py": "aff71e2b8ff72b0fa87c38312b9437d97b4d96733066226283a27a3a0eae2254"
+    },
+    "display_name": "DDIF"
+  },
+  "smgunet": {
+    "commit": "115ce7790f8b1ef45c2f9497e31ec5360455774d",
+    "url": "https://github.com/yansql/SMGU-Net",
+    "family": "learning",
+    "source_distribution": "obtain_separately_from_upstream",
+    "content_sha256": {
+      "dataloader.py": "824f51ec2cf25ed1bf208ff9ddc7f4996d5b72b09a73259665552971bb63c496",
+      "functions.py": "5c8c6d15abcf7263845adf849305caaf30d8cf81b331b8500c42afe740b3768a",
+      "model.py": "ce3b1370e94a6b2abf58678bbfc3d9cd21acb1d97cb66edc39485a71711b0b60",
+      "test.py": "32da4e74a88ef41a4138c90b99f58e5cee9e36174ee603a9c7e3bb473b893641",
+      "train.py": "d05821a4a8c0be17d95c0c0142686fcfbd7413b2f074cad06391f025cb44ae35"
+    },
+    "display_name": "SMGU-Net"
+  },
+  "mcifnet": {
+    "commit": "0fe8cfff31aaa0f23d7af9490c48be23fd018146",
+    "url": "https://github.com/chunyuzhu/MCIFNet",
+    "family": "learning",
+    "source_distribution": "obtain_separately_from_upstream",
+    "content_sha256": {
+      "models/MCIFNet.py": "88f7124a28c31172b6908a206c91ef4c82177d99dfbb938c13cb2f7089503b11"
+    },
+    "display_name": "MCIFNet"
+  },
+  "ssfnr": {
+    "commit": "52884f94089217de93c412fada563d5d292b170e",
+    "url": "https://github.com/chuangjiefang/SSFNR",
+    "family": "learning",
+    "source_distribution": "obtain_separately_from_upstream",
+    "content_sha256": {
+      "data/common.py": "41f017bffe57f234c8f67a5d0f903071dd3ec47963a476fc66dbbc68d7f8439d",
+      "utility.py": "3b2e5490b69f5653da9e8ce3748e7d530619dcafa7da79d6cf8ba3c1c69dbd24",
+      "model/SSFNR.py": "6b5f757a606d4d57eec9c3b897336de9d51e55618e7d7b93256a65c0ab1e66a7"
+    },
+    "display_name": "SSFNR"
+  },
+  "bhsrnet": {
+    "commit": "0b32678662ab67d14d92e4e5ac9bdb2dfb6d13c7",
+    "url": "https://github.com/Dou0405/BHSR-Net",
+    "family": "learning",
+    "source_distribution": "obtain_separately_from_upstream",
+    "content_sha256": {
+      "models.py": "ef131db45fa1f2594c69238b45a62cdd57c30ffb7c0701d5cbc641de8001e94b",
+      "modules.py": "236e9a2271b9698dd913d7c0ad4a1587303a45f0cefef65f5de26d056e145e95"
+    },
+    "display_name": "BHSR-Net"
+  },
+  "emr_diff": {
+    "commit": "cc851ec7b597bbe259c1cdc413a13e19a386d228",
+    "url": "https://github.com/luocz55/EMR-Diff",
+    "family": "learning",
+    "source_distribution": "obtain_separately_from_upstream",
+    "content_sha256": {
+      "CBMA.py": "fa89880dad40f14603a5115707362075231e434b2345d4b46e291b83c61979c6",
+      "core.py": "75d698962c24c513b7140767f6208de32276557c4972da3e274feba337260802",
+      "EMRDiff.py": "0c99ac3f782839d70debce1493468f48dc14aa84bd1ed68b8458920293b62a26",
+      "Test.py": "3e6a2e2c408cc6736f9cc3d55ccbe4536aa5db1efc7218a4520a7cf798b3b2ed",
+      "Train.py": "79afbe83f2fa7c8569c2604a04bbc18ba5bb774e9519a3857823cf6e64431d29",
+      "arch/BAFUnet.py": "d732fcf6ecb086f347c0c6ec422578e8e9a97e88405568df7d415a216e94d0a7",
+      "arch/basic_ops.py": "cfa304c37745b144df31f767af14922bb89e432dfdb1251bee62cd9a4a479a70",
+      "arch/fp16_util.py": "80447c0e9ad264492c1fade0e00f6f02a10ecfa00a1a2f3c79067419e3dabfac",
+      "arch/losses.py": "0b0f5a5532910fbc7f16d30f2b891d8f1e20aa88881589ce4eacc2cc6ce06026",
+      "arch/resample.py": "e7a19590deb7dd4dd9ef8e6d7991036182384716046e82fee22af48c7b9f13e8",
+      "arch/respace.py": "12a9bf00ec7ea11fa508aa34b61c4bc3ac9719a728b8ed4e2b8d3f1882884fb2",
+      "arch/script_util.py": "ab68d754c4e2b22168f1967c8ebe14521320a7e1d1ab04d4b7b04d3867a39b29",
+      "arch/solvers.py": "bbd767c45620f96a922823338da3a8804e1785e888a1d509c893c872cd256a68",
+      "arch/swin.py": "e8a0b8859d29a46d05e9e2dfafafd7f07509fdac60bc0567e751fb11dc42bc2a",
+      "arch/swin_transformer.py": "77d8f44171d2d01202736cfbce05ea9ecddba717f116573bbd84d1b8420a54f1",
+      "dataset_loader/dataloader.py": "6016eb1d377c3a60568f93db3c65d1c9eff0178071555c5fb0924c066b3b3f9a",
+      "model/ResShift_model.py": "69c85351ca9da0842613b1f09a5795ebe3ac03061ee31833cf5fcec542dcc48d",
+      "SRF/SRF_made.py": "1cc61f4bf3f930a1e353938afd4c547b5da8f1f203e924e017cfe961934f19c5"
+    },
+    "display_name": "EMR-Diff"
+  },
+  "cnmf": {
+    "display_name": "CNMF",
+    "family": "traditional",
+    "commit": null,
+    "paper_doi": "10.1109/TGRS.2011.2161320",
+    "url": "https://doi.org/10.1109/TGRS.2011.2161320",
+    "source_distribution": "paper_reference"
+  },
+  "hysure": {
+    "display_name": "HySure",
+    "family": "traditional",
+    "url": "https://github.com/alfaiate/HySure",
+    "commit": "8652a5838b95c29ca056f7921f8ac58def6bbaf7",
+    "paper_doi": "10.1109/TGRS.2014.2375320",
+    "source_distribution": "obtain_separately_from_upstream"
+  },
+  "rfuse": {
+    "display_name": "R-FUSE",
+    "family": "traditional",
+    "url": "https://github.com/qw245/BlindFuse",
+    "commit": "167c8c8d8ba2b9418c80ec010055ead38ab985e5",
+    "paper_doi": "10.1109/LSP.2016.2608858",
+    "source_distribution": "obtain_separately_from_upstream"
+  }
+}
