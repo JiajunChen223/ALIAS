@@ -3,15 +3,24 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "alias-experiment-support"
+name = "alias-hsi-fusion"
 version = "0.1.0"
-description = "Experimental settings and supporting utilities for the ALIAS manuscript"
+description = "ALIAS hyperspectral and multispectral fusion with learned priors and analytical reconstruction"
 requires-python = ">=3.10"
-dependencies = ["numpy>=1.24", "scipy>=1.10", "torch>=2.1"]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "torch>=2.1"]
+readme = "README.md"
 license = {file = "LICENSE"}
 
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+alias-train = "alias.train:main"
+alias-predict = "alias.predict:main"
+alias-evaluate = "alias.evaluate:main"
+
 [tool.setuptools.packages.find]
-include = ["preprocessing*", "metrics*", "training*", "baselines*"]
+include = ["alias", "preprocessing*", "metrics*", "training*", "baselines*"]
 
 [tool.setuptools.package-data]
 baselines = ["sources.json"]

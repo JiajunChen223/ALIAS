@@ -1,0 +1,10 @@
+{
+  "records": [
+    {
+      "scene_id": "evaluation_scene",
+      "reference": "reference.npy",
+      "prediction": "prediction.npy",
+      "region_mask": "region_mask.npy"
+    }
+  ]
+}

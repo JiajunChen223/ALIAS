@@ -1,0 +1,12 @@
+{
+  "split": "train",
+  "response": "response.npy",
+  "records": [
+    {
+      "scene_id": "training_scene",
+      "split": "train",
+      "path": "training_scene.npz",
+      "origins": "training_origins.npy"
+    }
+  ]
+}
